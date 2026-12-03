@@ -609,7 +609,7 @@ function renderWiltView(game, left, right) {
   const used = s.powerUps ? s.powerUps.used : 4;
   right.innerHTML = `<h3>WILT METER</h3><div id="wiltMeter"><div class="wm-label">${q ? `${q.remaining.toFixed(1)}s LEFT — ${q.letter}` : 'CLEAR'}</div><div class="wm-track"><div class="wm-fill" id="wiltMeterFill" style="width:${meterPct}%"></div></div></div>`
     + `<hr><div class="teal" style="font-size:14px">CHAIN ×${s.chainCount}${s.chainCount === 3 ? ' HELD' : ''}</div>${q ? `<div class="red">IF ${q.letter} WILTS: CHAIN BREAKS</div><div>lose ×3</div>` : ''}`
-    + `<hr><h3>THE TRADE</h3><div><b>ROOT ×2</b> — double points, but a wilt costs a root</div><div><b>BANK IT ×1</b> — normal score, safe</div><div class="red" style="font-size:11px;font-weight:800">ARM RULE: CHAIN ×3 TO ARM — ${s.chainCount === 3 ? 'HELD NOW, READY TO ARM' : 'CHAIN ×3 TO ARM'}</div>`
+    + `<hr><h3>THE TRADE</h3><div><b>ROOT ×2</b> — double points, but a wilt costs a root</div><div><b>BANK IT ×1</b> — normal score, safe</div><div class="red" style="font-size:11px;font-weight:800">ARM RULE: CHAIN ×3 TO ARM — ${s.chainCount === 3 ? 'HELD NOW, READY TO ARM' : 'TRACE 3 SAME-ROOT WORDS'}</div>`
     + `<hr><h3>POWER-UPS ${used}/10</h3><div class="row"><span>HINT · SWAP · SHUFFLE</span></div><div class="row"><span>FREEZE</span></div><div class="row"><span>BADGES ${earned}/12</span><span>${'★'.repeat(earned)}${'☆'.repeat(12 - earned)}</span></div>`
     + `<hr><div class="row"><span>WIN</span><b>${fmt(WIN)}</b></div><div class="row"><span>NEED</span><b class="red">${fmt(Math.max(0, WIN - s.score))}</b></div>`;
 }
@@ -735,7 +735,7 @@ export function render(game) {
       <h3>WHY YOU LOST</h3>
       ${s.whyLostLog.slice(0, 3).map((w) => `<div>${w}</div>`).join('') || '<div class="dim">No misses yet.</div>'}
       <hr>
-      <div class="row"><span>STREAK</span><b>${s.streak} WORDS</b></div>
+      <div class="row"><span>STREAK</span><b>${s.streak} ${s.streak === 1 ? 'WORD' : 'WORDS'}</b></div>
       <div class="row"><span>HINTS LEFT</span><b>${s.powerUps ? s.powerUps.HINT : HINTS}</b></div>
       <div class="row"><span>WORDS FOUND</span><b>${s.log.length} / 600</b></div>
       <div class="row"><span>DAILY</span><b>${s.modeFlags?.daily ? `PUZZLE ${s.dailyPuzzleId}/40 · S${s.dailySeason}` : 'DAY 12/30<br>OCEAN ×2'}</b></div>
@@ -846,7 +846,7 @@ export function render(game) {
       : `ROUND ${s.round} COMPLETE`;
     el('roundoverScore').textContent = `ROUND SCORE +${fmt(s.roundScore ?? 0)} · TOTAL ${fmt(s.score)}`;
     el('roundoverBreakdown').textContent = stats.best
-      ? `${stats.unique} WORDS · BEST ${stats.best.word} +${fmt(stats.best.points)} · BOSS +${fmt(bossSum)}`
+      ? `${stats.unique} ${stats.unique === 1 ? 'WORD' : 'WORDS'} · BEST ${stats.best.word} +${fmt(stats.best.points)} · BOSS +${fmt(bossSum)}`
       : 'No words traced yet this game.';
     let detail;
     if (s.modeFlags?.daily) {
