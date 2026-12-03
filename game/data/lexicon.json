@@ -1,0 +1,4332 @@
+{
+  "meta": {
+    "game": "WORDROOTS",
+    "bounty": "u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01",
+    "source": "LEDGER.md \u00a71 (families) + \u00a76 (24 log words); ledger is canon",
+    "totalWords": 600,
+    "families": 14,
+    "logWords": 24,
+    "logTotal": 1247680,
+    "logTop3": 502320,
+    "logOther21": 745360,
+    "pointsFormulaNonLog": "len(word) * (800 + 400 * tierValue); Tier 3 (6) = 3200/letter, Tier 2 (4) = 2400/letter, Tier 1 (2) = 1600/letter. Monotonic in length and tier; all non-log words score below log #4 (68,000).",
+    "pointsNote": "The 24 log words carry LEDGER-FIXED points (Option A, LEDGER \u00a72: log points are ledger-defined, not formula-computed). A non-log word may share a numeric value with a log word; only the 24 log words' own points are ledger-fixed.",
+    "affixesNote": "Heuristic count (0-2) of derivational prefixes/suffixes; inflectional -S/-ES/-ED/-ING are not counted."
+  },
+  "families": [
+    {
+      "root": "AQUA",
+      "meaning": "water",
+      "origin": "Latin",
+      "tier": 3,
+      "tierValue": 6,
+      "wordCount": 64
+    },
+    {
+      "root": "ASTR",
+      "meaning": "star",
+      "origin": "Greek",
+      "tier": 3,
+      "tierValue": 6,
+      "wordCount": 58
+    },
+    {
+      "root": "CHRON",
+      "meaning": "time",
+      "origin": "Greek",
+      "tier": 3,
+      "tierValue": 6,
+      "wordCount": 54
+    },
+    {
+      "root": "TERRA",
+      "meaning": "earth",
+      "origin": "Latin",
+      "tier": 2,
+      "tierValue": 4,
+      "wordCount": 50
+    },
+    {
+      "root": "LUMEN",
+      "meaning": "light",
+      "origin": "Latin",
+      "tier": 2,
+      "tierValue": 4,
+      "wordCount": 48
+    },
+    {
+      "root": "MORT",
+      "meaning": "death",
+      "origin": "Latin",
+      "tier": 2,
+      "tierValue": 4,
+      "wordCount": 46
+    },
+    {
+      "root": "SOL",
+      "meaning": "sun",
+      "origin": "Latin",
+      "tier": 2,
+      "tierValue": 4,
+      "wordCount": 44
+    },
+    {
+      "root": "PHOB",
+      "meaning": "fear",
+      "origin": "Greek",
+      "tier": 2,
+      "tierValue": 4,
+      "wordCount": 42
+    },
+    {
+      "root": "AMOR",
+      "meaning": "love",
+      "origin": "Latin",
+      "tier": 2,
+      "tierValue": 4,
+      "wordCount": 40
+    },
+    {
+      "root": "VOC",
+      "meaning": "voice / call",
+      "origin": "Latin",
+      "tier": 1,
+      "tierValue": 2,
+      "wordCount": 38
+    },
+    {
+      "root": "SCRIB",
+      "meaning": "write",
+      "origin": "Latin",
+      "tier": 1,
+      "tierValue": 2,
+      "wordCount": 34
+    },
+    {
+      "root": "PORT",
+      "meaning": "carry",
+      "origin": "Latin",
+      "tier": 1,
+      "tierValue": 2,
+      "wordCount": 32
+    },
+    {
+      "root": "LUN",
+      "meaning": "moon",
+      "origin": "Latin",
+      "tier": 1,
+      "tierValue": 2,
+      "wordCount": 28
+    },
+    {
+      "root": "FLOR",
+      "meaning": "flower",
+      "origin": "Latin",
+      "tier": 1,
+      "tierValue": 2,
+      "wordCount": 22
+    }
+  ],
+  "words": [
+    {
+      "spelling": "AQUARIUM",
+      "family": "AQUA",
+      "affixes": 1,
+      "points": 247680,
+      "found": true
+    },
+    {
+      "spelling": "AQUEDUCT",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 156240,
+      "found": true
+    },
+    {
+      "spelling": "AQUATIC",
+      "family": "AQUA",
+      "affixes": 1,
+      "points": 98400,
+      "found": true
+    },
+    {
+      "spelling": "AQUIFER",
+      "family": "AQUA",
+      "affixes": 1,
+      "points": 68000,
+      "found": true
+    },
+    {
+      "spelling": "AQUA",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "AQUACULTURAL",
+      "family": "AQUA",
+      "affixes": 1,
+      "points": 38400,
+      "found": false
+    },
+    {
+      "spelling": "AQUACULTURALLY",
+      "family": "AQUA",
+      "affixes": 1,
+      "points": 44800,
+      "found": false
+    },
+    {
+      "spelling": "AQUACULTURE",
+      "family": "AQUA",
+      "affixes": 1,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "AQUACULTURES",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 38400,
+      "found": false
+    },
+    {
+      "spelling": "AQUACULTURIST",
+      "family": "AQUA",
+      "affixes": 1,
+      "points": 41600,
+      "found": false
+    },
+    {
+      "spelling": "AQUACULTURISTS",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 44800,
+      "found": false
+    },
+    {
+      "spelling": "AQUAEROBIC",
+      "family": "AQUA",
+      "affixes": 1,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "AQUAEROBICS",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "AQUAFARM",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 25600,
+      "found": false
+    },
+    {
+      "spelling": "AQUAFARMER",
+      "family": "AQUA",
+      "affixes": 1,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "AQUAFARMERS",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "AQUAFARMING",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "AQUAFARMS",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "AQUAMARINE",
+      "family": "AQUA",
+      "affixes": 1,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "AQUAMARINES",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "AQUANAUT",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 25600,
+      "found": false
+    },
+    {
+      "spelling": "AQUANAUTS",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "AQUAPARK",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 25600,
+      "found": false
+    },
+    {
+      "spelling": "AQUAPARKS",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "AQUAPHOBIA",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "AQUAPHOBIAS",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "AQUAPHOBIC",
+      "family": "AQUA",
+      "affixes": 1,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "AQUAPLANE",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "AQUAPLANED",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "AQUAPLANES",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "AQUAPLANING",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "AQUAPORIN",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "AQUARELLE",
+      "family": "AQUA",
+      "affixes": 1,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "AQUARELLES",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "AQUARELLIST",
+      "family": "AQUA",
+      "affixes": 1,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "AQUARELLISTS",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 38400,
+      "found": false
+    },
+    {
+      "spelling": "AQUARIAN",
+      "family": "AQUA",
+      "affixes": 1,
+      "points": 25600,
+      "found": false
+    },
+    {
+      "spelling": "AQUARIANS",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "AQUARIST",
+      "family": "AQUA",
+      "affixes": 1,
+      "points": 25600,
+      "found": false
+    },
+    {
+      "spelling": "AQUARISTS",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "AQUARIUMS",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "AQUASCAPE",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "AQUASCAPED",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "AQUASCAPER",
+      "family": "AQUA",
+      "affixes": 1,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "AQUASCAPERS",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "AQUASCAPES",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "AQUASCAPING",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "AQUATICS",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 25600,
+      "found": false
+    },
+    {
+      "spelling": "AQUATINT",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 25600,
+      "found": false
+    },
+    {
+      "spelling": "AQUATINTED",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "AQUATINTER",
+      "family": "AQUA",
+      "affixes": 1,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "AQUATINTERS",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "AQUATINTING",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "AQUATINTS",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "AQUAVIT",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 22400,
+      "found": false
+    },
+    {
+      "spelling": "AQUAVITS",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 25600,
+      "found": false
+    },
+    {
+      "spelling": "AQUEDUCTS",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "AQUEOUS",
+      "family": "AQUA",
+      "affixes": 1,
+      "points": 22400,
+      "found": false
+    },
+    {
+      "spelling": "AQUICULTURE",
+      "family": "AQUA",
+      "affixes": 1,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "AQUICULTURES",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 38400,
+      "found": false
+    },
+    {
+      "spelling": "AQUICULTURIST",
+      "family": "AQUA",
+      "affixes": 1,
+      "points": 41600,
+      "found": false
+    },
+    {
+      "spelling": "AQUICULTURISTS",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 44800,
+      "found": false
+    },
+    {
+      "spelling": "AQUIFEROUS",
+      "family": "AQUA",
+      "affixes": 1,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "AQUIFERS",
+      "family": "AQUA",
+      "affixes": 0,
+      "points": 25600,
+      "found": false
+    },
+    {
+      "spelling": "ASTRONAUT",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 53000,
+      "found": true
+    },
+    {
+      "spelling": "ASTER",
+      "family": "ASTR",
+      "affixes": 1,
+      "points": 16000,
+      "found": false
+    },
+    {
+      "spelling": "ASTERISK",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 25600,
+      "found": false
+    },
+    {
+      "spelling": "ASTERISKED",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "ASTERISKS",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "ASTERISM",
+      "family": "ASTR",
+      "affixes": 1,
+      "points": 25600,
+      "found": false
+    },
+    {
+      "spelling": "ASTERISMS",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "ASTEROID",
+      "family": "ASTR",
+      "affixes": 1,
+      "points": 25600,
+      "found": false
+    },
+    {
+      "spelling": "ASTEROIDAL",
+      "family": "ASTR",
+      "affixes": 1,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "ASTEROIDS",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "ASTERS",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "ASTRAL",
+      "family": "ASTR",
+      "affixes": 1,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "ASTROBIOLOGICAL",
+      "family": "ASTR",
+      "affixes": 1,
+      "points": 48000,
+      "found": false
+    },
+    {
+      "spelling": "ASTROBIOLOGIST",
+      "family": "ASTR",
+      "affixes": 1,
+      "points": 44800,
+      "found": false
+    },
+    {
+      "spelling": "ASTROBIOLOGY",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 38400,
+      "found": false
+    },
+    {
+      "spelling": "ASTROCHEMISTRY",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 44800,
+      "found": false
+    },
+    {
+      "spelling": "ASTROCOMPASS",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 38400,
+      "found": false
+    },
+    {
+      "spelling": "ASTROCOMPASSES",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 44800,
+      "found": false
+    },
+    {
+      "spelling": "ASTROCYTE",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "ASTROCYTES",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "ASTRODOME",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "ASTRODOMES",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "ASTRODYNAMICS",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 41600,
+      "found": false
+    },
+    {
+      "spelling": "ASTROGEOLOGY",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 38400,
+      "found": false
+    },
+    {
+      "spelling": "ASTROLABE",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "ASTROLABES",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "ASTROLOGER",
+      "family": "ASTR",
+      "affixes": 1,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "ASTROLOGERS",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "ASTROLOGICAL",
+      "family": "ASTR",
+      "affixes": 1,
+      "points": 38400,
+      "found": false
+    },
+    {
+      "spelling": "ASTROLOGICALLY",
+      "family": "ASTR",
+      "affixes": 1,
+      "points": 44800,
+      "found": false
+    },
+    {
+      "spelling": "ASTROLOGIST",
+      "family": "ASTR",
+      "affixes": 1,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "ASTROLOGISTS",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 38400,
+      "found": false
+    },
+    {
+      "spelling": "ASTROLOGY",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "ASTRONAUTIC",
+      "family": "ASTR",
+      "affixes": 1,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "ASTRONAUTICAL",
+      "family": "ASTR",
+      "affixes": 1,
+      "points": 41600,
+      "found": false
+    },
+    {
+      "spelling": "ASTRONAUTICS",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 38400,
+      "found": false
+    },
+    {
+      "spelling": "ASTRONAUTS",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "ASTRONAVIGATION",
+      "family": "ASTR",
+      "affixes": 1,
+      "points": 48000,
+      "found": false
+    },
+    {
+      "spelling": "ASTRONAVIGATOR",
+      "family": "ASTR",
+      "affixes": 1,
+      "points": 44800,
+      "found": false
+    },
+    {
+      "spelling": "ASTRONAVIGATORS",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 48000,
+      "found": false
+    },
+    {
+      "spelling": "ASTRONOMER",
+      "family": "ASTR",
+      "affixes": 1,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "ASTRONOMERS",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "ASTRONOMIC",
+      "family": "ASTR",
+      "affixes": 1,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "ASTRONOMICAL",
+      "family": "ASTR",
+      "affixes": 1,
+      "points": 38400,
+      "found": false
+    },
+    {
+      "spelling": "ASTRONOMICALLY",
+      "family": "ASTR",
+      "affixes": 1,
+      "points": 44800,
+      "found": false
+    },
+    {
+      "spelling": "ASTRONOMY",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "ASTROPHOTOGRAPHER",
+      "family": "ASTR",
+      "affixes": 1,
+      "points": 54400,
+      "found": false
+    },
+    {
+      "spelling": "ASTROPHOTOGRAPHERS",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 57600,
+      "found": false
+    },
+    {
+      "spelling": "ASTROPHOTOGRAPHY",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 51200,
+      "found": false
+    },
+    {
+      "spelling": "ASTROPHYSICAL",
+      "family": "ASTR",
+      "affixes": 1,
+      "points": 41600,
+      "found": false
+    },
+    {
+      "spelling": "ASTROPHYSICIST",
+      "family": "ASTR",
+      "affixes": 1,
+      "points": 44800,
+      "found": false
+    },
+    {
+      "spelling": "ASTROPHYSICISTS",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 48000,
+      "found": false
+    },
+    {
+      "spelling": "ASTROPHYSICS",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 38400,
+      "found": false
+    },
+    {
+      "spelling": "ASTROTURF",
+      "family": "ASTR",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "DISASTER",
+      "family": "ASTR",
+      "affixes": 2,
+      "points": 25600,
+      "found": false
+    },
+    {
+      "spelling": "DISASTERS",
+      "family": "ASTR",
+      "affixes": 1,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "DISASTROUS",
+      "family": "ASTR",
+      "affixes": 2,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "DISASTROUSLY",
+      "family": "ASTR",
+      "affixes": 2,
+      "points": 38400,
+      "found": false
+    },
+    {
+      "spelling": "CHRONICLE",
+      "family": "CHRON",
+      "affixes": 0,
+      "points": 49000,
+      "found": true
+    },
+    {
+      "spelling": "ANACHRONISM",
+      "family": "CHRON",
+      "affixes": 1,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "ANACHRONISMS",
+      "family": "CHRON",
+      "affixes": 0,
+      "points": 38400,
+      "found": false
+    },
+    {
+      "spelling": "ANACHRONISTIC",
+      "family": "CHRON",
+      "affixes": 1,
+      "points": 41600,
+      "found": false
+    },
+    {
+      "spelling": "ANACHRONISTICALLY",
+      "family": "CHRON",
+      "affixes": 1,
+      "points": 54400,
+      "found": false
+    },
+    {
+      "spelling": "CHRONIC",
+      "family": "CHRON",
+      "affixes": 1,
+      "points": 22400,
+      "found": false
+    },
+    {
+      "spelling": "CHRONICALLY",
+      "family": "CHRON",
+      "affixes": 1,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "CHRONICITY",
+      "family": "CHRON",
+      "affixes": 1,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "CHRONICLED",
+      "family": "CHRON",
+      "affixes": 0,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "CHRONICLER",
+      "family": "CHRON",
+      "affixes": 1,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "CHRONICLERS",
+      "family": "CHRON",
+      "affixes": 0,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "CHRONICLES",
+      "family": "CHRON",
+      "affixes": 0,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "CHRONICLING",
+      "family": "CHRON",
+      "affixes": 0,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "CHRONICNESS",
+      "family": "CHRON",
+      "affixes": 1,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "CHRONOBIOLOGIST",
+      "family": "CHRON",
+      "affixes": 1,
+      "points": 48000,
+      "found": false
+    },
+    {
+      "spelling": "CHRONOBIOLOGISTS",
+      "family": "CHRON",
+      "affixes": 0,
+      "points": 51200,
+      "found": false
+    },
+    {
+      "spelling": "CHRONOBIOLOGY",
+      "family": "CHRON",
+      "affixes": 0,
+      "points": 41600,
+      "found": false
+    },
+    {
+      "spelling": "CHRONOGRAM",
+      "family": "CHRON",
+      "affixes": 0,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "CHRONOGRAMS",
+      "family": "CHRON",
+      "affixes": 0,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "CHRONOGRAPH",
+      "family": "CHRON",
+      "affixes": 0,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "CHRONOGRAPHIC",
+      "family": "CHRON",
+      "affixes": 1,
+      "points": 41600,
+      "found": false
+    },
+    {
+      "spelling": "CHRONOGRAPHS",
+      "family": "CHRON",
+      "affixes": 0,
+      "points": 38400,
+      "found": false
+    },
+    {
+      "spelling": "CHRONOLOGIC",
+      "family": "CHRON",
+      "affixes": 1,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "CHRONOLOGICAL",
+      "family": "CHRON",
+      "affixes": 1,
+      "points": 41600,
+      "found": false
+    },
+    {
+      "spelling": "CHRONOLOGICALLY",
+      "family": "CHRON",
+      "affixes": 1,
+      "points": 48000,
+      "found": false
+    },
+    {
+      "spelling": "CHRONOLOGIES",
+      "family": "CHRON",
+      "affixes": 0,
+      "points": 38400,
+      "found": false
+    },
+    {
+      "spelling": "CHRONOLOGIST",
+      "family": "CHRON",
+      "affixes": 1,
+      "points": 38400,
+      "found": false
+    },
+    {
+      "spelling": "CHRONOLOGISTS",
+      "family": "CHRON",
+      "affixes": 0,
+      "points": 41600,
+      "found": false
+    },
+    {
+      "spelling": "CHRONOLOGY",
+      "family": "CHRON",
+      "affixes": 0,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "CHRONOMETER",
+      "family": "CHRON",
+      "affixes": 1,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "CHRONOMETERS",
+      "family": "CHRON",
+      "affixes": 0,
+      "points": 38400,
+      "found": false
+    },
+    {
+      "spelling": "CHRONOMETRIC",
+      "family": "CHRON",
+      "affixes": 1,
+      "points": 38400,
+      "found": false
+    },
+    {
+      "spelling": "CHRONOMETRIST",
+      "family": "CHRON",
+      "affixes": 1,
+      "points": 41600,
+      "found": false
+    },
+    {
+      "spelling": "CHRONOMETRISTS",
+      "family": "CHRON",
+      "affixes": 0,
+      "points": 44800,
+      "found": false
+    },
+    {
+      "spelling": "CHRONOMETRY",
+      "family": "CHRON",
+      "affixes": 0,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "CHRONOSCOPE",
+      "family": "CHRON",
+      "affixes": 0,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "CHRONOSCOPES",
+      "family": "CHRON",
+      "affixes": 0,
+      "points": 38400,
+      "found": false
+    },
+    {
+      "spelling": "CHRONOTHERAPY",
+      "family": "CHRON",
+      "affixes": 0,
+      "points": 41600,
+      "found": false
+    },
+    {
+      "spelling": "CHRONOTYPE",
+      "family": "CHRON",
+      "affixes": 0,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "CHRONOTYPES",
+      "family": "CHRON",
+      "affixes": 0,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "DIACHRONIC",
+      "family": "CHRON",
+      "affixes": 2,
+      "points": 32000,
+      "found": false
+    },
+    {
+      "spelling": "DIACHRONICALLY",
+      "family": "CHRON",
+      "affixes": 2,
+      "points": 44800,
+      "found": false
+    },
+    {
+      "spelling": "DIACHRONY",
+      "family": "CHRON",
+      "affixes": 1,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "SYNCHRONICITY",
+      "family": "CHRON",
+      "affixes": 2,
+      "points": 41600,
+      "found": false
+    },
+    {
+      "spelling": "SYNCHRONIZATION",
+      "family": "CHRON",
+      "affixes": 2,
+      "points": 48000,
+      "found": false
+    },
+    {
+      "spelling": "SYNCHRONIZE",
+      "family": "CHRON",
+      "affixes": 1,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "SYNCHRONIZED",
+      "family": "CHRON",
+      "affixes": 1,
+      "points": 38400,
+      "found": false
+    },
+    {
+      "spelling": "SYNCHRONIZER",
+      "family": "CHRON",
+      "affixes": 2,
+      "points": 38400,
+      "found": false
+    },
+    {
+      "spelling": "SYNCHRONIZERS",
+      "family": "CHRON",
+      "affixes": 1,
+      "points": 41600,
+      "found": false
+    },
+    {
+      "spelling": "SYNCHRONIZES",
+      "family": "CHRON",
+      "affixes": 1,
+      "points": 38400,
+      "found": false
+    },
+    {
+      "spelling": "SYNCHRONIZING",
+      "family": "CHRON",
+      "affixes": 1,
+      "points": 41600,
+      "found": false
+    },
+    {
+      "spelling": "SYNCHRONOUS",
+      "family": "CHRON",
+      "affixes": 2,
+      "points": 35200,
+      "found": false
+    },
+    {
+      "spelling": "SYNCHRONOUSLY",
+      "family": "CHRON",
+      "affixes": 2,
+      "points": 41600,
+      "found": false
+    },
+    {
+      "spelling": "SYNCHRONY",
+      "family": "CHRON",
+      "affixes": 1,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "TERRAFORM",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 64000,
+      "found": true
+    },
+    {
+      "spelling": "TERRAIN",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 21000,
+      "found": true
+    },
+    {
+      "spelling": "EXTRATERRESTRIAL",
+      "family": "TERRA",
+      "affixes": 2,
+      "points": 38400,
+      "found": false
+    },
+    {
+      "spelling": "EXTRATERRESTRIALS",
+      "family": "TERRA",
+      "affixes": 1,
+      "points": 40800,
+      "found": false
+    },
+    {
+      "spelling": "SUBTERRANEAN",
+      "family": "TERRA",
+      "affixes": 1,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "SUBTERRANEANLY",
+      "family": "TERRA",
+      "affixes": 2,
+      "points": 33600,
+      "found": false
+    },
+    {
+      "spelling": "SUBTERRANEANS",
+      "family": "TERRA",
+      "affixes": 1,
+      "points": 31200,
+      "found": false
+    },
+    {
+      "spelling": "SUBTERRANEOUS",
+      "family": "TERRA",
+      "affixes": 2,
+      "points": 31200,
+      "found": false
+    },
+    {
+      "spelling": "TERRACE",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 16800,
+      "found": false
+    },
+    {
+      "spelling": "TERRACED",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "TERRACES",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "TERRACING",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "TERRACOTTA",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "TERRACOTTAS",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "TERRAFORMABLE",
+      "family": "TERRA",
+      "affixes": 1,
+      "points": 31200,
+      "found": false
+    },
+    {
+      "spelling": "TERRAFORMED",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "TERRAFORMER",
+      "family": "TERRA",
+      "affixes": 1,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "TERRAFORMERS",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "TERRAFORMING",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "TERRAINS",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "TERRAN",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "TERRANE",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 16800,
+      "found": false
+    },
+    {
+      "spelling": "TERRANES",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "TERRANS",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 16800,
+      "found": false
+    },
+    {
+      "spelling": "TERRAPIN",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "TERRAPINS",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "TERRAQUEOUS",
+      "family": "TERRA",
+      "affixes": 1,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "TERRARIA",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "TERRARIUM",
+      "family": "TERRA",
+      "affixes": 1,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "TERRARIUMS",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "TERRAZZO",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "TERRAZZOS",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "TERRENE",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 16800,
+      "found": false
+    },
+    {
+      "spelling": "TERRESTRIAL",
+      "family": "TERRA",
+      "affixes": 1,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "TERRESTRIALLY",
+      "family": "TERRA",
+      "affixes": 1,
+      "points": 31200,
+      "found": false
+    },
+    {
+      "spelling": "TERRESTRIALS",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "TERRICOLOUS",
+      "family": "TERRA",
+      "affixes": 1,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "TERRITORIAL",
+      "family": "TERRA",
+      "affixes": 1,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "TERRITORIALISM",
+      "family": "TERRA",
+      "affixes": 1,
+      "points": 33600,
+      "found": false
+    },
+    {
+      "spelling": "TERRITORIALISMS",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 36000,
+      "found": false
+    },
+    {
+      "spelling": "TERRITORIALIST",
+      "family": "TERRA",
+      "affixes": 1,
+      "points": 33600,
+      "found": false
+    },
+    {
+      "spelling": "TERRITORIALISTS",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 36000,
+      "found": false
+    },
+    {
+      "spelling": "TERRITORIALITY",
+      "family": "TERRA",
+      "affixes": 1,
+      "points": 33600,
+      "found": false
+    },
+    {
+      "spelling": "TERRITORIALIZE",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 33600,
+      "found": false
+    },
+    {
+      "spelling": "TERRITORIALIZED",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 36000,
+      "found": false
+    },
+    {
+      "spelling": "TERRITORIALIZES",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 36000,
+      "found": false
+    },
+    {
+      "spelling": "TERRITORIALIZING",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 38400,
+      "found": false
+    },
+    {
+      "spelling": "TERRITORIALLY",
+      "family": "TERRA",
+      "affixes": 1,
+      "points": 31200,
+      "found": false
+    },
+    {
+      "spelling": "TERRITORIES",
+      "family": "TERRA",
+      "affixes": 0,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "TERRITORY",
+      "family": "TERRA",
+      "affixes": 1,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "LUMINOUS",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 60000,
+      "found": true
+    },
+    {
+      "spelling": "LUCID",
+      "family": "LUMEN",
+      "affixes": 0,
+      "points": 11000,
+      "found": true
+    },
+    {
+      "spelling": "ELUCIDATE",
+      "family": "LUMEN",
+      "affixes": 0,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "ELUCIDATED",
+      "family": "LUMEN",
+      "affixes": 0,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "ELUCIDATES",
+      "family": "LUMEN",
+      "affixes": 0,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "ELUCIDATING",
+      "family": "LUMEN",
+      "affixes": 0,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "ELUCIDATION",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "ELUCIDATIONS",
+      "family": "LUMEN",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "ELUCIDATIVE",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "ELUCIDATOR",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "ELUCIDATORS",
+      "family": "LUMEN",
+      "affixes": 0,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "ILLUMINABLE",
+      "family": "LUMEN",
+      "affixes": 2,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "ILLUMINATE",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "ILLUMINATED",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "ILLUMINATES",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "ILLUMINATING",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "ILLUMINATION",
+      "family": "LUMEN",
+      "affixes": 2,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "ILLUMINATIONS",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 31200,
+      "found": false
+    },
+    {
+      "spelling": "ILLUMINATIVE",
+      "family": "LUMEN",
+      "affixes": 2,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "ILLUMINATOR",
+      "family": "LUMEN",
+      "affixes": 2,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "ILLUMINATORS",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "ILLUMINE",
+      "family": "LUMEN",
+      "affixes": 2,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "ILLUMINED",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "ILLUMINES",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "ILLUMINING",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "LUCENT",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "LUCIDITIES",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "LUCIDITY",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "LUCIDLY",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 16800,
+      "found": false
+    },
+    {
+      "spelling": "LUCIDNESS",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "LUCUBRATE",
+      "family": "LUMEN",
+      "affixes": 0,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "LUCUBRATION",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "LUCUBRATIONS",
+      "family": "LUMEN",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "LUMEN",
+      "family": "LUMEN",
+      "affixes": 0,
+      "points": 12000,
+      "found": false
+    },
+    {
+      "spelling": "LUMENS",
+      "family": "LUMEN",
+      "affixes": 0,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "LUMINA",
+      "family": "LUMEN",
+      "affixes": 0,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "LUMINAL",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 16800,
+      "found": false
+    },
+    {
+      "spelling": "LUMINANCE",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "LUMINANCES",
+      "family": "LUMEN",
+      "affixes": 0,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "LUMINARIES",
+      "family": "LUMEN",
+      "affixes": 0,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "LUMINARY",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "LUMINESCENCE",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "LUMINESCENT",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "LUMINESCENTLY",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 31200,
+      "found": false
+    },
+    {
+      "spelling": "LUMINOSITIES",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "LUMINOSITY",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "LUMINOUSLY",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "LUMINOUSNESS",
+      "family": "LUMEN",
+      "affixes": 1,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "MORTALITY",
+      "family": "MORT",
+      "affixes": 1,
+      "points": 56000,
+      "found": true
+    },
+    {
+      "spelling": "IMMORTAL",
+      "family": "MORT",
+      "affixes": 2,
+      "points": 42000,
+      "found": true
+    },
+    {
+      "spelling": "ANTIMORTEM",
+      "family": "MORT",
+      "affixes": 1,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "IMMORTALITIES",
+      "family": "MORT",
+      "affixes": 2,
+      "points": 31200,
+      "found": false
+    },
+    {
+      "spelling": "IMMORTALITY",
+      "family": "MORT",
+      "affixes": 2,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "IMMORTALIZATION",
+      "family": "MORT",
+      "affixes": 2,
+      "points": 36000,
+      "found": false
+    },
+    {
+      "spelling": "IMMORTALIZE",
+      "family": "MORT",
+      "affixes": 1,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "IMMORTALIZED",
+      "family": "MORT",
+      "affixes": 1,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "IMMORTALIZES",
+      "family": "MORT",
+      "affixes": 1,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "IMMORTALIZING",
+      "family": "MORT",
+      "affixes": 1,
+      "points": 31200,
+      "found": false
+    },
+    {
+      "spelling": "IMMORTALLY",
+      "family": "MORT",
+      "affixes": 2,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "IMMORTALS",
+      "family": "MORT",
+      "affixes": 1,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "MORTAL",
+      "family": "MORT",
+      "affixes": 1,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "MORTALITIES",
+      "family": "MORT",
+      "affixes": 1,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "MORTALIZATIONS",
+      "family": "MORT",
+      "affixes": 0,
+      "points": 33600,
+      "found": false
+    },
+    {
+      "spelling": "MORTALIZE",
+      "family": "MORT",
+      "affixes": 0,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "MORTALIZED",
+      "family": "MORT",
+      "affixes": 0,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "MORTALIZES",
+      "family": "MORT",
+      "affixes": 0,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "MORTALIZING",
+      "family": "MORT",
+      "affixes": 0,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "MORTALLY",
+      "family": "MORT",
+      "affixes": 1,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "MORTALNESS",
+      "family": "MORT",
+      "affixes": 1,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "MORTALS",
+      "family": "MORT",
+      "affixes": 0,
+      "points": 16800,
+      "found": false
+    },
+    {
+      "spelling": "MORTGAGE",
+      "family": "MORT",
+      "affixes": 1,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "MORTGAGEABLE",
+      "family": "MORT",
+      "affixes": 1,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "MORTGAGED",
+      "family": "MORT",
+      "affixes": 0,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "MORTGAGEE",
+      "family": "MORT",
+      "affixes": 0,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "MORTGAGEES",
+      "family": "MORT",
+      "affixes": 0,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "MORTGAGES",
+      "family": "MORT",
+      "affixes": 0,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "MORTGAGING",
+      "family": "MORT",
+      "affixes": 0,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "MORTGAGOR",
+      "family": "MORT",
+      "affixes": 1,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "MORTGAGORS",
+      "family": "MORT",
+      "affixes": 0,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "MORTICIAN",
+      "family": "MORT",
+      "affixes": 1,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "MORTICIANS",
+      "family": "MORT",
+      "affixes": 0,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "MORTIFICATION",
+      "family": "MORT",
+      "affixes": 1,
+      "points": 31200,
+      "found": false
+    },
+    {
+      "spelling": "MORTIFICATIONS",
+      "family": "MORT",
+      "affixes": 0,
+      "points": 33600,
+      "found": false
+    },
+    {
+      "spelling": "MORTIFIED",
+      "family": "MORT",
+      "affixes": 0,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "MORTIFIES",
+      "family": "MORT",
+      "affixes": 0,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "MORTIFY",
+      "family": "MORT",
+      "affixes": 0,
+      "points": 16800,
+      "found": false
+    },
+    {
+      "spelling": "MORTIFYING",
+      "family": "MORT",
+      "affixes": 0,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "MORTUARIES",
+      "family": "MORT",
+      "affixes": 0,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "MORTUARY",
+      "family": "MORT",
+      "affixes": 1,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "POSTMORTEM",
+      "family": "MORT",
+      "affixes": 1,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "POSTMORTEMS",
+      "family": "MORT",
+      "affixes": 1,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "PREMORTAL",
+      "family": "MORT",
+      "affixes": 2,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "PREMORTALLY",
+      "family": "MORT",
+      "affixes": 2,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "PREMORTALS",
+      "family": "MORT",
+      "affixes": 1,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "SOLARIZE",
+      "family": "SOL",
+      "affixes": 0,
+      "points": 29000,
+      "found": true
+    },
+    {
+      "spelling": "SOLSTICE",
+      "family": "SOL",
+      "affixes": 0,
+      "points": 27000,
+      "found": true
+    },
+    {
+      "spelling": "INSOLATE",
+      "family": "SOL",
+      "affixes": 1,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "INSOLATED",
+      "family": "SOL",
+      "affixes": 1,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "INSOLATES",
+      "family": "SOL",
+      "affixes": 1,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "INSOLATING",
+      "family": "SOL",
+      "affixes": 1,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "INSOLATION",
+      "family": "SOL",
+      "affixes": 2,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "INSOLATIONS",
+      "family": "SOL",
+      "affixes": 1,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "INSOLATOR",
+      "family": "SOL",
+      "affixes": 2,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "INSOLATORS",
+      "family": "SOL",
+      "affixes": 1,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "PARASOL",
+      "family": "SOL",
+      "affixes": 0,
+      "points": 16800,
+      "found": false
+    },
+    {
+      "spelling": "PARASOLLED",
+      "family": "SOL",
+      "affixes": 0,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "PARASOLS",
+      "family": "SOL",
+      "affixes": 0,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "SOL",
+      "family": "SOL",
+      "affixes": 0,
+      "points": 7200,
+      "found": false
+    },
+    {
+      "spelling": "SOLAR",
+      "family": "SOL",
+      "affixes": 1,
+      "points": 12000,
+      "found": false
+    },
+    {
+      "spelling": "SOLARGRAPH",
+      "family": "SOL",
+      "affixes": 0,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "SOLARGRAPHIC",
+      "family": "SOL",
+      "affixes": 1,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "SOLARGRAPHIES",
+      "family": "SOL",
+      "affixes": 0,
+      "points": 31200,
+      "found": false
+    },
+    {
+      "spelling": "SOLARGRAPHS",
+      "family": "SOL",
+      "affixes": 0,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "SOLARGRAPHY",
+      "family": "SOL",
+      "affixes": 0,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "SOLARIA",
+      "family": "SOL",
+      "affixes": 0,
+      "points": 16800,
+      "found": false
+    },
+    {
+      "spelling": "SOLARIAN",
+      "family": "SOL",
+      "affixes": 1,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "SOLARIANS",
+      "family": "SOL",
+      "affixes": 0,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "SOLARISM",
+      "family": "SOL",
+      "affixes": 1,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "SOLARISMS",
+      "family": "SOL",
+      "affixes": 0,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "SOLARIST",
+      "family": "SOL",
+      "affixes": 1,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "SOLARISTIC",
+      "family": "SOL",
+      "affixes": 1,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "SOLARISTS",
+      "family": "SOL",
+      "affixes": 0,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "SOLARIUM",
+      "family": "SOL",
+      "affixes": 1,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "SOLARIUMS",
+      "family": "SOL",
+      "affixes": 0,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "SOLARIZABLE",
+      "family": "SOL",
+      "affixes": 1,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "SOLARIZATION",
+      "family": "SOL",
+      "affixes": 1,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "SOLARIZATIONS",
+      "family": "SOL",
+      "affixes": 0,
+      "points": 31200,
+      "found": false
+    },
+    {
+      "spelling": "SOLARIZED",
+      "family": "SOL",
+      "affixes": 0,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "SOLARIZER",
+      "family": "SOL",
+      "affixes": 1,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "SOLARIZERS",
+      "family": "SOL",
+      "affixes": 0,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "SOLARIZES",
+      "family": "SOL",
+      "affixes": 0,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "SOLARIZING",
+      "family": "SOL",
+      "affixes": 0,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "SOLARPOND",
+      "family": "SOL",
+      "affixes": 0,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "SOLARSCOPE",
+      "family": "SOL",
+      "affixes": 0,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "SOLARSCOPES",
+      "family": "SOL",
+      "affixes": 0,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "SOLS",
+      "family": "SOL",
+      "affixes": 0,
+      "points": 9600,
+      "found": false
+    },
+    {
+      "spelling": "SOLSTICES",
+      "family": "SOL",
+      "affixes": 0,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "SOLSTITIAL",
+      "family": "SOL",
+      "affixes": 1,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "PHOBIA",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 15000,
+      "found": true
+    },
+    {
+      "spelling": "ACROPHOBIA",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "ACROPHOBIAS",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "ACROPHOBIC",
+      "family": "PHOB",
+      "affixes": 1,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "AEROPHOBIA",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "AEROPHOBIAS",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "AEROPHOBIC",
+      "family": "PHOB",
+      "affixes": 1,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "AGORAPHOBIA",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "AGORAPHOBIAS",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "AGORAPHOBIC",
+      "family": "PHOB",
+      "affixes": 1,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "ARACHNOPHOBIA",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 31200,
+      "found": false
+    },
+    {
+      "spelling": "ARACHNOPHOBIAS",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 33600,
+      "found": false
+    },
+    {
+      "spelling": "ARACHNOPHOBIC",
+      "family": "PHOB",
+      "affixes": 1,
+      "points": 31200,
+      "found": false
+    },
+    {
+      "spelling": "CLAUSTROPHOBIA",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 33600,
+      "found": false
+    },
+    {
+      "spelling": "CLAUSTROPHOBIAS",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 36000,
+      "found": false
+    },
+    {
+      "spelling": "CLAUSTROPHOBIC",
+      "family": "PHOB",
+      "affixes": 1,
+      "points": 33600,
+      "found": false
+    },
+    {
+      "spelling": "HEMOPHOBIA",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "HEMOPHOBIAS",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "HEMOPHOBIC",
+      "family": "PHOB",
+      "affixes": 1,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "HOMOPHOBIA",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "HOMOPHOBIAS",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "HOMOPHOBIC",
+      "family": "PHOB",
+      "affixes": 1,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "HYDROPHOBIA",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "HYDROPHOBIAS",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "HYDROPHOBIC",
+      "family": "PHOB",
+      "affixes": 1,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "NECROPHOBIA",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "NECROPHOBIAS",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "NECROPHOBIC",
+      "family": "PHOB",
+      "affixes": 1,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "NYCTOPHOBIA",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "NYCTOPHOBIAS",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "NYCTOPHOBIC",
+      "family": "PHOB",
+      "affixes": 1,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "PHOBIAS",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 16800,
+      "found": false
+    },
+    {
+      "spelling": "PHOBIC",
+      "family": "PHOB",
+      "affixes": 1,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "PHOTOPHOBIA",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "PHOTOPHOBIAS",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "PHOTOPHOBIC",
+      "family": "PHOB",
+      "affixes": 1,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "XENOPHOBIA",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "XENOPHOBIAS",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "XENOPHOBIC",
+      "family": "PHOB",
+      "affixes": 1,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "ZOOPHOBIA",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "ZOOPHOBIAS",
+      "family": "PHOB",
+      "affixes": 0,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "ZOOPHOBIC",
+      "family": "PHOB",
+      "affixes": 1,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "AMOROUS",
+      "family": "AMOR",
+      "affixes": 1,
+      "points": 23000,
+      "found": true
+    },
+    {
+      "spelling": "ENAMOR",
+      "family": "AMOR",
+      "affixes": 2,
+      "points": 17000,
+      "found": true
+    },
+    {
+      "spelling": "AMATEUR",
+      "family": "AMOR",
+      "affixes": 0,
+      "points": 16800,
+      "found": false
+    },
+    {
+      "spelling": "AMATEURISH",
+      "family": "AMOR",
+      "affixes": 1,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "AMATEURISHLY",
+      "family": "AMOR",
+      "affixes": 1,
+      "points": 28800,
+      "found": false
+    },
+    {
+      "spelling": "AMATEURISHNESS",
+      "family": "AMOR",
+      "affixes": 1,
+      "points": 33600,
+      "found": false
+    },
+    {
+      "spelling": "AMATEURISHNESSES",
+      "family": "AMOR",
+      "affixes": 0,
+      "points": 38400,
+      "found": false
+    },
+    {
+      "spelling": "AMATEURISM",
+      "family": "AMOR",
+      "affixes": 1,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "AMATEURISMS",
+      "family": "AMOR",
+      "affixes": 0,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "AMATEURS",
+      "family": "AMOR",
+      "affixes": 0,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "AMATIVE",
+      "family": "AMOR",
+      "affixes": 1,
+      "points": 16800,
+      "found": false
+    },
+    {
+      "spelling": "AMATIVELY",
+      "family": "AMOR",
+      "affixes": 1,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "AMATIVENESS",
+      "family": "AMOR",
+      "affixes": 1,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "AMATORIAL",
+      "family": "AMOR",
+      "affixes": 1,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "AMATORIALLY",
+      "family": "AMOR",
+      "affixes": 1,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "AMATORY",
+      "family": "AMOR",
+      "affixes": 1,
+      "points": 16800,
+      "found": false
+    },
+    {
+      "spelling": "AMORETTI",
+      "family": "AMOR",
+      "affixes": 0,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "AMORETTO",
+      "family": "AMOR",
+      "affixes": 0,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "AMORINI",
+      "family": "AMOR",
+      "affixes": 0,
+      "points": 16800,
+      "found": false
+    },
+    {
+      "spelling": "AMORINO",
+      "family": "AMOR",
+      "affixes": 0,
+      "points": 16800,
+      "found": false
+    },
+    {
+      "spelling": "AMORIST",
+      "family": "AMOR",
+      "affixes": 1,
+      "points": 16800,
+      "found": false
+    },
+    {
+      "spelling": "AMORISTIC",
+      "family": "AMOR",
+      "affixes": 1,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "AMORISTS",
+      "family": "AMOR",
+      "affixes": 0,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "AMOROSO",
+      "family": "AMOR",
+      "affixes": 0,
+      "points": 16800,
+      "found": false
+    },
+    {
+      "spelling": "AMOROUSLY",
+      "family": "AMOR",
+      "affixes": 1,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "AMOROUSNESS",
+      "family": "AMOR",
+      "affixes": 1,
+      "points": 26400,
+      "found": false
+    },
+    {
+      "spelling": "AMOROUSNESSES",
+      "family": "AMOR",
+      "affixes": 0,
+      "points": 31200,
+      "found": false
+    },
+    {
+      "spelling": "AMOUR",
+      "family": "AMOR",
+      "affixes": 0,
+      "points": 12000,
+      "found": false
+    },
+    {
+      "spelling": "AMOURS",
+      "family": "AMOR",
+      "affixes": 0,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "ENAMORED",
+      "family": "AMOR",
+      "affixes": 1,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "ENAMORER",
+      "family": "AMOR",
+      "affixes": 2,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "ENAMORERS",
+      "family": "AMOR",
+      "affixes": 1,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "ENAMORING",
+      "family": "AMOR",
+      "affixes": 1,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "ENAMORS",
+      "family": "AMOR",
+      "affixes": 1,
+      "points": 16800,
+      "found": false
+    },
+    {
+      "spelling": "ENAMOUR",
+      "family": "AMOR",
+      "affixes": 1,
+      "points": 16800,
+      "found": false
+    },
+    {
+      "spelling": "ENAMOURED",
+      "family": "AMOR",
+      "affixes": 1,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "ENAMOURING",
+      "family": "AMOR",
+      "affixes": 1,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "ENAMOURS",
+      "family": "AMOR",
+      "affixes": 1,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "PARAMOUR",
+      "family": "AMOR",
+      "affixes": 0,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "PARAMOURS",
+      "family": "AMOR",
+      "affixes": 0,
+      "points": 21600,
+      "found": false
+    },
+    {
+      "spelling": "VOCALIST",
+      "family": "VOC",
+      "affixes": 1,
+      "points": 39000,
+      "found": true
+    },
+    {
+      "spelling": "VOCATION",
+      "family": "VOC",
+      "affixes": 1,
+      "points": 25000,
+      "found": true
+    },
+    {
+      "spelling": "ADVOCACY",
+      "family": "VOC",
+      "affixes": 0,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "ADVOCATE",
+      "family": "VOC",
+      "affixes": 0,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "ADVOCATED",
+      "family": "VOC",
+      "affixes": 0,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "ADVOCATES",
+      "family": "VOC",
+      "affixes": 0,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "ADVOCATING",
+      "family": "VOC",
+      "affixes": 0,
+      "points": 16000,
+      "found": false
+    },
+    {
+      "spelling": "INVOCATION",
+      "family": "VOC",
+      "affixes": 2,
+      "points": 16000,
+      "found": false
+    },
+    {
+      "spelling": "INVOKE",
+      "family": "VOC",
+      "affixes": 1,
+      "points": 9600,
+      "found": false
+    },
+    {
+      "spelling": "INVOKED",
+      "family": "VOC",
+      "affixes": 1,
+      "points": 11200,
+      "found": false
+    },
+    {
+      "spelling": "INVOKES",
+      "family": "VOC",
+      "affixes": 1,
+      "points": 11200,
+      "found": false
+    },
+    {
+      "spelling": "INVOKING",
+      "family": "VOC",
+      "affixes": 1,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "VOCABLE",
+      "family": "VOC",
+      "affixes": 1,
+      "points": 11200,
+      "found": false
+    },
+    {
+      "spelling": "VOCABLES",
+      "family": "VOC",
+      "affixes": 0,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "VOCABULARIES",
+      "family": "VOC",
+      "affixes": 0,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "VOCABULARY",
+      "family": "VOC",
+      "affixes": 1,
+      "points": 16000,
+      "found": false
+    },
+    {
+      "spelling": "VOCAL",
+      "family": "VOC",
+      "affixes": 1,
+      "points": 8000,
+      "found": false
+    },
+    {
+      "spelling": "VOCALIC",
+      "family": "VOC",
+      "affixes": 1,
+      "points": 11200,
+      "found": false
+    },
+    {
+      "spelling": "VOCALISTS",
+      "family": "VOC",
+      "affixes": 0,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "VOCALIZATION",
+      "family": "VOC",
+      "affixes": 1,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "VOCALIZATIONS",
+      "family": "VOC",
+      "affixes": 0,
+      "points": 20800,
+      "found": false
+    },
+    {
+      "spelling": "VOCALIZE",
+      "family": "VOC",
+      "affixes": 0,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "VOCALIZED",
+      "family": "VOC",
+      "affixes": 0,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "VOCALIZES",
+      "family": "VOC",
+      "affixes": 0,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "VOCALIZING",
+      "family": "VOC",
+      "affixes": 0,
+      "points": 16000,
+      "found": false
+    },
+    {
+      "spelling": "VOCALLY",
+      "family": "VOC",
+      "affixes": 1,
+      "points": 11200,
+      "found": false
+    },
+    {
+      "spelling": "VOCALS",
+      "family": "VOC",
+      "affixes": 0,
+      "points": 9600,
+      "found": false
+    },
+    {
+      "spelling": "VOCIFERATE",
+      "family": "VOC",
+      "affixes": 0,
+      "points": 16000,
+      "found": false
+    },
+    {
+      "spelling": "VOCIFERATED",
+      "family": "VOC",
+      "affixes": 0,
+      "points": 17600,
+      "found": false
+    },
+    {
+      "spelling": "VOCIFERATES",
+      "family": "VOC",
+      "affixes": 0,
+      "points": 17600,
+      "found": false
+    },
+    {
+      "spelling": "VOCIFERATING",
+      "family": "VOC",
+      "affixes": 0,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "VOCIFERATION",
+      "family": "VOC",
+      "affixes": 1,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "VOCIFEROUS",
+      "family": "VOC",
+      "affixes": 1,
+      "points": 16000,
+      "found": false
+    },
+    {
+      "spelling": "VOICE",
+      "family": "VOC",
+      "affixes": 0,
+      "points": 8000,
+      "found": false
+    },
+    {
+      "spelling": "VOICED",
+      "family": "VOC",
+      "affixes": 0,
+      "points": 9600,
+      "found": false
+    },
+    {
+      "spelling": "VOICELESS",
+      "family": "VOC",
+      "affixes": 1,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "VOICES",
+      "family": "VOC",
+      "affixes": 0,
+      "points": 9600,
+      "found": false
+    },
+    {
+      "spelling": "VOICING",
+      "family": "VOC",
+      "affixes": 0,
+      "points": 11200,
+      "found": false
+    },
+    {
+      "spelling": "SCRIBBLE",
+      "family": "SCRIB",
+      "affixes": 0,
+      "points": 32360,
+      "found": true
+    },
+    {
+      "spelling": "DESCRIBE",
+      "family": "SCRIB",
+      "affixes": 1,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "DESCRIBED",
+      "family": "SCRIB",
+      "affixes": 1,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "DESCRIBES",
+      "family": "SCRIB",
+      "affixes": 1,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "DESCRIPTION",
+      "family": "SCRIB",
+      "affixes": 2,
+      "points": 17600,
+      "found": false
+    },
+    {
+      "spelling": "DESCRIPTIVE",
+      "family": "SCRIB",
+      "affixes": 2,
+      "points": 17600,
+      "found": false
+    },
+    {
+      "spelling": "INSCRIBE",
+      "family": "SCRIB",
+      "affixes": 1,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "INSCRIBED",
+      "family": "SCRIB",
+      "affixes": 1,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "INSCRIBES",
+      "family": "SCRIB",
+      "affixes": 1,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "INSCRIPTION",
+      "family": "SCRIB",
+      "affixes": 2,
+      "points": 17600,
+      "found": false
+    },
+    {
+      "spelling": "PRESCRIBE",
+      "family": "SCRIB",
+      "affixes": 1,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "PRESCRIBES",
+      "family": "SCRIB",
+      "affixes": 1,
+      "points": 16000,
+      "found": false
+    },
+    {
+      "spelling": "PRESCRIPTION",
+      "family": "SCRIB",
+      "affixes": 2,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "SCRIBBLED",
+      "family": "SCRIB",
+      "affixes": 0,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "SCRIBBLER",
+      "family": "SCRIB",
+      "affixes": 1,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "SCRIBBLERS",
+      "family": "SCRIB",
+      "affixes": 0,
+      "points": 16000,
+      "found": false
+    },
+    {
+      "spelling": "SCRIBBLES",
+      "family": "SCRIB",
+      "affixes": 0,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "SCRIBBLING",
+      "family": "SCRIB",
+      "affixes": 0,
+      "points": 16000,
+      "found": false
+    },
+    {
+      "spelling": "SCRIBE",
+      "family": "SCRIB",
+      "affixes": 0,
+      "points": 9600,
+      "found": false
+    },
+    {
+      "spelling": "SCRIBED",
+      "family": "SCRIB",
+      "affixes": 0,
+      "points": 11200,
+      "found": false
+    },
+    {
+      "spelling": "SCRIBES",
+      "family": "SCRIB",
+      "affixes": 0,
+      "points": 11200,
+      "found": false
+    },
+    {
+      "spelling": "SCRIBING",
+      "family": "SCRIB",
+      "affixes": 0,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "SCRIPT",
+      "family": "SCRIB",
+      "affixes": 0,
+      "points": 9600,
+      "found": false
+    },
+    {
+      "spelling": "SCRIPTED",
+      "family": "SCRIB",
+      "affixes": 0,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "SCRIPTING",
+      "family": "SCRIB",
+      "affixes": 0,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "SCRIPTS",
+      "family": "SCRIB",
+      "affixes": 0,
+      "points": 11200,
+      "found": false
+    },
+    {
+      "spelling": "SCRIPTURAL",
+      "family": "SCRIB",
+      "affixes": 1,
+      "points": 16000,
+      "found": false
+    },
+    {
+      "spelling": "SCRIPTURE",
+      "family": "SCRIB",
+      "affixes": 1,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "SCRIPTURES",
+      "family": "SCRIB",
+      "affixes": 0,
+      "points": 16000,
+      "found": false
+    },
+    {
+      "spelling": "SUBSCRIBE",
+      "family": "SCRIB",
+      "affixes": 1,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "SUBSCRIBES",
+      "family": "SCRIB",
+      "affixes": 1,
+      "points": 16000,
+      "found": false
+    },
+    {
+      "spelling": "SUBSCRIPTION",
+      "family": "SCRIB",
+      "affixes": 2,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "TRANSCRIBE",
+      "family": "SCRIB",
+      "affixes": 1,
+      "points": 16000,
+      "found": false
+    },
+    {
+      "spelling": "TRANSCRIBED",
+      "family": "SCRIB",
+      "affixes": 1,
+      "points": 17600,
+      "found": false
+    },
+    {
+      "spelling": "TRANSPORT",
+      "family": "PORT",
+      "affixes": 1,
+      "points": 46000,
+      "found": true
+    },
+    {
+      "spelling": "PORTABLE",
+      "family": "PORT",
+      "affixes": 1,
+      "points": 36000,
+      "found": true
+    },
+    {
+      "spelling": "AIRPORT",
+      "family": "PORT",
+      "affixes": 0,
+      "points": 11200,
+      "found": false
+    },
+    {
+      "spelling": "AIRPORTS",
+      "family": "PORT",
+      "affixes": 0,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "DEPORT",
+      "family": "PORT",
+      "affixes": 1,
+      "points": 9600,
+      "found": false
+    },
+    {
+      "spelling": "DEPORTATION",
+      "family": "PORT",
+      "affixes": 2,
+      "points": 17600,
+      "found": false
+    },
+    {
+      "spelling": "DEPORTED",
+      "family": "PORT",
+      "affixes": 1,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "EXPORTED",
+      "family": "PORT",
+      "affixes": 0,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "EXPORTER",
+      "family": "PORT",
+      "affixes": 1,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "EXPORTS",
+      "family": "PORT",
+      "affixes": 0,
+      "points": 11200,
+      "found": false
+    },
+    {
+      "spelling": "IMPORT",
+      "family": "PORT",
+      "affixes": 1,
+      "points": 9600,
+      "found": false
+    },
+    {
+      "spelling": "IMPORTED",
+      "family": "PORT",
+      "affixes": 1,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "IMPORTER",
+      "family": "PORT",
+      "affixes": 2,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "IMPORTING",
+      "family": "PORT",
+      "affixes": 1,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "IMPORTS",
+      "family": "PORT",
+      "affixes": 1,
+      "points": 11200,
+      "found": false
+    },
+    {
+      "spelling": "PORT",
+      "family": "PORT",
+      "affixes": 0,
+      "points": 6400,
+      "found": false
+    },
+    {
+      "spelling": "PORTABILITY",
+      "family": "PORT",
+      "affixes": 1,
+      "points": 17600,
+      "found": false
+    },
+    {
+      "spelling": "PORTAGE",
+      "family": "PORT",
+      "affixes": 1,
+      "points": 11200,
+      "found": false
+    },
+    {
+      "spelling": "PORTAL",
+      "family": "PORT",
+      "affixes": 1,
+      "points": 9600,
+      "found": false
+    },
+    {
+      "spelling": "PORTALS",
+      "family": "PORT",
+      "affixes": 0,
+      "points": 11200,
+      "found": false
+    },
+    {
+      "spelling": "PORTER",
+      "family": "PORT",
+      "affixes": 1,
+      "points": 9600,
+      "found": false
+    },
+    {
+      "spelling": "PORTERS",
+      "family": "PORT",
+      "affixes": 0,
+      "points": 11200,
+      "found": false
+    },
+    {
+      "spelling": "PORTFOLIO",
+      "family": "PORT",
+      "affixes": 0,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "PORTS",
+      "family": "PORT",
+      "affixes": 0,
+      "points": 8000,
+      "found": false
+    },
+    {
+      "spelling": "REPORT",
+      "family": "PORT",
+      "affixes": 1,
+      "points": 9600,
+      "found": false
+    },
+    {
+      "spelling": "REPORTED",
+      "family": "PORT",
+      "affixes": 1,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "REPORTER",
+      "family": "PORT",
+      "affixes": 2,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "REPORTS",
+      "family": "PORT",
+      "affixes": 1,
+      "points": 11200,
+      "found": false
+    },
+    {
+      "spelling": "SUPPORT",
+      "family": "PORT",
+      "affixes": 0,
+      "points": 11200,
+      "found": false
+    },
+    {
+      "spelling": "SUPPORTED",
+      "family": "PORT",
+      "affixes": 0,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "SUPPORTER",
+      "family": "PORT",
+      "affixes": 1,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "SUPPORTS",
+      "family": "PORT",
+      "affixes": 0,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "LUNAR",
+      "family": "LUN",
+      "affixes": 1,
+      "points": 13000,
+      "found": true
+    },
+    {
+      "spelling": "INTERLUNAR",
+      "family": "LUN",
+      "affixes": 2,
+      "points": 16000,
+      "found": false
+    },
+    {
+      "spelling": "LUNA",
+      "family": "LUN",
+      "affixes": 0,
+      "points": 6400,
+      "found": false
+    },
+    {
+      "spelling": "LUNACIES",
+      "family": "LUN",
+      "affixes": 0,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "LUNACY",
+      "family": "LUN",
+      "affixes": 0,
+      "points": 9600,
+      "found": false
+    },
+    {
+      "spelling": "LUNARIZE",
+      "family": "LUN",
+      "affixes": 0,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "LUNARIZED",
+      "family": "LUN",
+      "affixes": 0,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "LUNARIZES",
+      "family": "LUN",
+      "affixes": 0,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "LUNARIZING",
+      "family": "LUN",
+      "affixes": 0,
+      "points": 16000,
+      "found": false
+    },
+    {
+      "spelling": "LUNARLY",
+      "family": "LUN",
+      "affixes": 1,
+      "points": 11200,
+      "found": false
+    },
+    {
+      "spelling": "LUNARSCAPE",
+      "family": "LUN",
+      "affixes": 0,
+      "points": 16000,
+      "found": false
+    },
+    {
+      "spelling": "LUNARSCAPES",
+      "family": "LUN",
+      "affixes": 0,
+      "points": 17600,
+      "found": false
+    },
+    {
+      "spelling": "LUNATE",
+      "family": "LUN",
+      "affixes": 0,
+      "points": 9600,
+      "found": false
+    },
+    {
+      "spelling": "LUNATED",
+      "family": "LUN",
+      "affixes": 0,
+      "points": 11200,
+      "found": false
+    },
+    {
+      "spelling": "LUNATIC",
+      "family": "LUN",
+      "affixes": 1,
+      "points": 11200,
+      "found": false
+    },
+    {
+      "spelling": "LUNATICS",
+      "family": "LUN",
+      "affixes": 0,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "LUNATION",
+      "family": "LUN",
+      "affixes": 1,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "LUNATIONS",
+      "family": "LUN",
+      "affixes": 0,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "LUNES",
+      "family": "LUN",
+      "affixes": 0,
+      "points": 8000,
+      "found": false
+    },
+    {
+      "spelling": "LUNETTE",
+      "family": "LUN",
+      "affixes": 1,
+      "points": 11200,
+      "found": false
+    },
+    {
+      "spelling": "LUNETTES",
+      "family": "LUN",
+      "affixes": 0,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "LUNIFORM",
+      "family": "LUN",
+      "affixes": 0,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "LUNULA",
+      "family": "LUN",
+      "affixes": 0,
+      "points": 9600,
+      "found": false
+    },
+    {
+      "spelling": "LUNULAE",
+      "family": "LUN",
+      "affixes": 0,
+      "points": 11200,
+      "found": false
+    },
+    {
+      "spelling": "LUNULE",
+      "family": "LUN",
+      "affixes": 0,
+      "points": 9600,
+      "found": false
+    },
+    {
+      "spelling": "LUNULES",
+      "family": "LUN",
+      "affixes": 0,
+      "points": 11200,
+      "found": false
+    },
+    {
+      "spelling": "SUBLUNAR",
+      "family": "LUN",
+      "affixes": 2,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "SUBLUNARY",
+      "family": "LUN",
+      "affixes": 2,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "FLORIST",
+      "family": "FLOR",
+      "affixes": 1,
+      "points": 19000,
+      "found": true
+    },
+    {
+      "spelling": "FLORA",
+      "family": "FLOR",
+      "affixes": 0,
+      "points": 8000,
+      "found": false
+    },
+    {
+      "spelling": "FLORAL",
+      "family": "FLOR",
+      "affixes": 1,
+      "points": 9600,
+      "found": false
+    },
+    {
+      "spelling": "FLORALLY",
+      "family": "FLOR",
+      "affixes": 1,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "FLORAS",
+      "family": "FLOR",
+      "affixes": 0,
+      "points": 9600,
+      "found": false
+    },
+    {
+      "spelling": "FLORIBUNDA",
+      "family": "FLOR",
+      "affixes": 0,
+      "points": 16000,
+      "found": false
+    },
+    {
+      "spelling": "FLORIBUNDAS",
+      "family": "FLOR",
+      "affixes": 0,
+      "points": 17600,
+      "found": false
+    },
+    {
+      "spelling": "FLORICULTURAL",
+      "family": "FLOR",
+      "affixes": 1,
+      "points": 20800,
+      "found": false
+    },
+    {
+      "spelling": "FLORICULTURE",
+      "family": "FLOR",
+      "affixes": 1,
+      "points": 19200,
+      "found": false
+    },
+    {
+      "spelling": "FLORICULTURIST",
+      "family": "FLOR",
+      "affixes": 1,
+      "points": 22400,
+      "found": false
+    },
+    {
+      "spelling": "FLORICULTURISTS",
+      "family": "FLOR",
+      "affixes": 0,
+      "points": 24000,
+      "found": false
+    },
+    {
+      "spelling": "FLORID",
+      "family": "FLOR",
+      "affixes": 0,
+      "points": 9600,
+      "found": false
+    },
+    {
+      "spelling": "FLORIDITY",
+      "family": "FLOR",
+      "affixes": 1,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "FLORIDLY",
+      "family": "FLOR",
+      "affixes": 1,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "FLORIDNESS",
+      "family": "FLOR",
+      "affixes": 1,
+      "points": 16000,
+      "found": false
+    },
+    {
+      "spelling": "FLORISTRY",
+      "family": "FLOR",
+      "affixes": 0,
+      "points": 14400,
+      "found": false
+    },
+    {
+      "spelling": "FLOURISH",
+      "family": "FLOR",
+      "affixes": 1,
+      "points": 12800,
+      "found": false
+    },
+    {
+      "spelling": "FLOURISHED",
+      "family": "FLOR",
+      "affixes": 0,
+      "points": 16000,
+      "found": false
+    },
+    {
+      "spelling": "FLOURISHES",
+      "family": "FLOR",
+      "affixes": 0,
+      "points": 16000,
+      "found": false
+    },
+    {
+      "spelling": "FLOURISHING",
+      "family": "FLOR",
+      "affixes": 0,
+      "points": 17600,
+      "found": false
+    },
+    {
+      "spelling": "INFLORESCENCE",
+      "family": "FLOR",
+      "affixes": 2,
+      "points": 20800,
+      "found": false
+    },
+    {
+      "spelling": "INFLORESCENCES",
+      "family": "FLOR",
+      "affixes": 1,
+      "points": 22400,
+      "found": false
+    }
+  ]
+}
