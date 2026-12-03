@@ -49,7 +49,7 @@ export function fmtClock(seconds) {
 }
 
 const CSS = `
-#game{position:relative;width:1024px;height:640px;overflow:hidden;background-color:#1B2A4A;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;color:#1A1A1A;user-select:none}
+#game{position:relative;width:1024px;height:640px;overflow:hidden;flex-shrink:0;background-color:#1B2A4A;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;color:#1A1A1A;user-select:none}
 #game *{box-sizing:border-box}
 .bar{position:absolute;left:0;width:1024px;display:flex;align-items:center}
 #topBar{top:0;height:64px;background:#00BFA8;color:#1B2A4A;padding:0 12px;gap:12px}
@@ -76,7 +76,7 @@ const CSS = `
 .panel .red{color:#C0392B;font-weight:800}
 .panel hr{border:none;border-top:1px solid #00BFA8;margin:6px 0}
 #playfield{position:absolute;left:182px;top:76px;width:660px;height:488px;border:1.5px dashed #00BFA8;pointer-events:none}
-#grid{position:absolute;left:212px;top:88px;width:600px;height:196px}
+#grid{position:absolute;left:212px;top:88px;width:600px;height:196px;touch-action:none}
 #grid svg{position:absolute;left:0;top:0;z-index:1;pointer-events:none}
 .tile{position:absolute;width:71px;height:46px;background:#FFFFFF;border:2px solid #1B2A4A;color:#1B2A4A;font-size:24px;font-weight:800;display:flex;align-items:center;justify-content:center;z-index:2}
 .tile.gold{background:#FFD93D;border-width:3px}

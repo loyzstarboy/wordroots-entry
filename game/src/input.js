@@ -1,14 +1,19 @@
 // input.js — WORDROOTS input (T015, FR-004/FR-016, data-model §4).
-// Mouse: press on a tile to start a trace, drag across adjacent tiles,
-// release to judge. Keyboard: type letters to trace (first matching tile,
-// then an adjacent matching tile), Enter/Space to judge, Backspace to
-// drop the last tile, Escape to cancel. R restarts instantly (except
-// mid-trace, where R is a trace letter); P pauses/resumes (except mid-trace,
-// where P is a trace letter). 2/3/4 open the depth views (F-LVD: was L/V/D,
-// which hijacked keyboard traces starting with L, V or D) and Escape
-// exits them back to play. Buttons are wired in render.js; this module
-// owns only grid pointer input + window keys. All judging lives in main.js
-// (judgeTrace) — input never scores anything itself.
+// Pointer: press on a tile to start a trace, drag across adjacent tiles,
+// release to judge. Pointer events cover mouse + touch + pen (M2, F-MOBILE:
+// the old mousedown/mousemove/mouseup never fired a finger drag on mobile).
+// pointermove resolves the tile with elementFromPoint — NOT e.target —
+// because a touch pointer is implicitly captured to its pointerdown target
+// and e.target would stay the start tile for the whole drag. Keyboard: type
+// letters to trace (first matching tile, then an adjacent matching tile),
+// Enter/Space to judge, Backspace to drop the last tile, Escape to cancel.
+// R restarts instantly (except mid-trace, where R is a trace letter);
+// P pauses/resumes (except mid-trace, where P is a trace letter). 2/3/4
+// open the depth views (F-LVD: was L/V/D, which hijacked keyboard traces
+// starting with L, V or D) and Escape exits them back to play. Buttons are
+// wired in render.js; this module owns only grid pointer input + window keys.
+// All judging lives in main.js (judgeTrace) — input never scores anything
+// itself.
 export function attachInput(game, gridEl) {
   let dragging = false;
 
@@ -21,7 +26,20 @@ export function attachInput(game, gridEl) {
     return { row, col };
   }
 
-  gridEl.addEventListener('mousedown', (e) => {
+  // Tile under a point (M2): elementFromPoint, not e.target — a touch
+  // pointer is capture-bound to its pointerdown target, so e.target stays
+  // the start tile while the finger moves. The trace SVG has
+  // pointer-events:none, so the topmost element here is always a tile.
+  function tileFromPoint(x, y) {
+    const t = document.elementFromPoint(x, y)?.closest?.('.tile');
+    if (!t) return null;
+    const row = Number(t.dataset.row);
+    const col = Number(t.dataset.col);
+    if (!Number.isInteger(row) || !Number.isInteger(col)) return null;
+    return { row, col };
+  }
+
+  gridEl.addEventListener('pointerdown', (e) => {
     if (game.state.screen !== 'play' || game.state.stagedShot) return;
     const tile = tileFromEvent(e);
     if (!tile) return;
@@ -30,17 +48,20 @@ export function attachInput(game, gridEl) {
     game.beginTrace(tile);
   });
 
-  gridEl.addEventListener('mousemove', (e) => {
+  gridEl.addEventListener('pointermove', (e) => {
     if (!dragging || game.state.screen !== 'play' || game.state.stagedShot) return;
-    const tile = tileFromEvent(e);
+    const tile = tileFromPoint(e.clientX, e.clientY);
     if (tile) game.extendTrace(tile);
   });
 
-  window.addEventListener('mouseup', () => {
+  function endDrag() {
     if (!dragging) return;
     dragging = false;
     if (game.state.screen === 'play' && !game.state.stagedShot) game.endTrace();
-  });
+  }
+
+  window.addEventListener('pointerup', endDrag);
+  window.addEventListener('pointercancel', endDrag);
 
   window.addEventListener('keydown', (e) => {
     // R restarts instantly (FR-016) — from any screen, EXCEPT mid-trace:

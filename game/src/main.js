@@ -36,6 +36,25 @@ import { buildSkeleton, render, tileCenter as tileCenterOf } from './render.js';
 import { attachInput } from './input.js';
 import { shotFromUrl, stageShot } from './shots.js';
 
+// Mobile fit (M1, F-MOBILE): scale the fixed 1024x640 stage to the viewport
+// so the whole game is visible on a phone. scale = min(vw/1024, vh/640);
+// the body flex-centers the stage and the #1B2A4A page background is the
+// letterbox. Internal layout stays 1024x640 — only this CSS transform
+// changes, and tileCenter()/tileFromEvent use getBoundingClientRect /
+// elementFromPoint, which are transform-aware, so input mapping is intact.
+// At a 1024x640 viewport scale is EXACTLY 1, so NO transform is set at all
+// (the staged screenshots render pixel-identical — M3 gate).
+function fitStage() {
+  const el = document.getElementById('game');
+  if (!el) return;
+  const s = Math.min(window.innerWidth / 1024, window.innerHeight / 640);
+  el.style.transform = s === 1 ? '' : `scale(${s})`;
+  el.style.transformOrigin = 'center center';
+}
+fitStage();
+window.addEventListener('resize', fitStage);
+window.addEventListener('orientationchange', fitStage);
+
 const STEP = 1 / 60; // fixed-step loop
 
 function freshState(modeId, dailyId) {
